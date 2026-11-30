@@ -203,19 +203,15 @@ button{cursor:pointer;}
     font-weight:800;
 }
 
-/* State hover, active scroll, dan click */
-.nav-item:hover .nav-roll-top,
-.nav-item.active .nav-roll-top,
-.nav-item.is-clicked .nav-roll-top{
+/* State hover (hanya ketika kursor menyentuh) */
+.nav-item:hover .nav-roll-top{
     transform:translateY(-100%);
 }
-.nav-item:hover .nav-roll-bottom,
-.nav-item.active .nav-roll-bottom,
-.nav-item.is-clicked .nav-roll-bottom{
+.nav-item:hover .nav-roll-bottom{
     transform:translateY(-100%);
 }
 
-/* Underline wipe from left */
+/* Underline wipe from left (hanya ketika kursor menyentuh) */
 .nav-item::after{
     content:'';
     position:absolute;bottom:0;left:0;
@@ -225,9 +221,7 @@ button{cursor:pointer;}
     transform-origin:left center;
     transition:transform .38s cubic-bezier(0.16,1,0.3,1);
 }
-.nav-item:hover::after,
-.nav-item.active::after,
-.nav-item.is-clicked::after{
+.nav-item:hover::after{
     transform:scaleX(1);
 }
 
@@ -384,20 +378,14 @@ button{cursor:pointer;}
     color:var(--accent);
 }
 
-/* Saat di-hover, active scroll, atau saat di-pencet (klik) */
-.overlay-link:hover .overlay-roll-top,
-.overlay-link.active .overlay-roll-top,
-.overlay-link.is-clicked .overlay-roll-top{
+/* Saat kursor menyentuh (hover) saja */
+.overlay-link:hover .overlay-roll-top{
     transform:translateY(-100%);
 }
-.overlay-link:hover .overlay-roll-bottom,
-.overlay-link.active .overlay-roll-bottom,
-.overlay-link.is-clicked .overlay-roll-bottom{
+.overlay-link:hover .overlay-roll-bottom{
     transform:translateY(-100%);
 }
-.overlay-link:hover .overlay-link-num,
-.overlay-link.active .overlay-link-num,
-.overlay-link.is-clicked .overlay-link-num{
+.overlay-link:hover .overlay-link-num{
     color:var(--accent);
 }
 

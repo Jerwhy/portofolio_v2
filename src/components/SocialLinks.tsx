@@ -32,7 +32,7 @@ export function SocialLinks({ variant }: SocialLinksProps) {
         </svg>
       </a>
       <a
-        href="https://linkedin.com"
+        href="https://linkedin.com/in/jeremia"
         target="_blank"
         rel="noopener noreferrer"
         className={cls}

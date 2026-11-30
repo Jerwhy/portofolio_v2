@@ -15,7 +15,6 @@ export function ContactSection() {
     const payload = {
       name: String(formData.get("name") || ""),
       email: String(formData.get("email") || ""),
-      budget: String(formData.get("budget") || ""),
       message: String(formData.get("message") || ""),
     };
 
@@ -122,16 +121,6 @@ export function ContactSection() {
                   placeholder="your@email.com"
                   required
                 />
-              </div>
-              <div className="form-field">
-                <label htmlFor="contact-budget">Project Budget</label>
-                <select id="contact-budget" name="budget">
-                  <option value="">Select range...</option>
-                  <option>Under $1,000</option>
-                  <option>$1,000 — $5,000</option>
-                  <option>$5,000 — $15,000</option>
-                  <option>$15,000+</option>
-                </select>
               </div>
               <div className="form-field">
                 <label htmlFor="contact-message">Message</label>

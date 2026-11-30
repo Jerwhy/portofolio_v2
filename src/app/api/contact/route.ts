@@ -3,10 +3,9 @@ import { NextResponse } from "next/server";
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { name, email, budget, message } = body as {
+    const { name, email, message } = body as {
       name?: string;
       email?: string;
-      budget?: string;
       message?: string;
     };
 
@@ -21,7 +20,6 @@ export async function POST(request: Request) {
     console.info("[Contact Submission]", {
       name: name.trim(),
       email: email.trim(),
-      budget: budget || "Not specified",
       messageLength: message.trim().length,
       timestamp: new Date().toISOString(),
     });

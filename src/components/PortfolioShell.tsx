@@ -73,20 +73,6 @@ export function PortfolioShell() {
       if (!target) return;
 
       e.preventDefault();
-      const el = e.currentTarget;
-
-      if (el.classList.contains("nav-item")) {
-        document
-          .querySelectorAll(".nav-item")
-          .forEach((item) => item.classList.remove("is-clicked"));
-        el.classList.add("is-clicked");
-      }
-      if (el.classList.contains("overlay-link")) {
-        document
-          .querySelectorAll(".overlay-link")
-          .forEach((item) => item.classList.remove("is-clicked"));
-        el.classList.add("is-clicked");
-      }
 
       if (menuOpenRef.current) {
         setTimeout(() => {
@@ -282,26 +268,7 @@ export function PortfolioShell() {
       cleanups.push(() => window.removeEventListener("scroll", onHeroScroll));
     }
 
-    // 6. Active Nav Highlight (IntersectionObserver)
-    const sections = document.querySelectorAll("section[id], .section[id]");
-    const navLinks = document.querySelectorAll(".nav-item, .overlay-link");
-    const navObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const cur = entry.target.id;
-          navLinks.forEach((link) => {
-            const isActive = link.getAttribute("href") === "#" + cur;
-            link.classList.toggle("active", isActive);
-          });
-        });
-      },
-      { rootMargin: "-35% 0px -55% 0px", threshold: 0 }
-    );
-    sections.forEach((sec) => navObserver.observe(sec));
-    cleanups.push(() => navObserver.disconnect());
-
-    // 7. Scroll Kinetic Background Text
+    // 6. Scroll Kinetic Background Text
     const bgElements = document.querySelectorAll<HTMLElement>(".scroll-bg-text");
     if (bgElements.length) {
       let bgTicking = false;

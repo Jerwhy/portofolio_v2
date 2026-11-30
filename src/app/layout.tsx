@@ -19,9 +19,32 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "JEREMIA — Portfolio",
+  title: "Jeremia — Senior Frontend Developer & Next.js Specialist",
   description:
-    "Jeremia (JRY) — Frontend Developer & Cloud Enthusiast portfolio. Building responsive, high-performance web applications and scalable cloud architectures.",
+    "Portofolio Jeremia — Frontend Developer & Cloud Enthusiast dengan pengalaman 3+ tahun membangun web modern berbasis React, Next.js, dan performa tinggi.",
+  keywords: [
+    "Frontend Developer",
+    "Next.js Specialist",
+    "React Developer",
+    "Web Performance",
+    "Cloud Enthusiast",
+    "Jeremia Portfolio",
+    "Indonesia Frontend Developer",
+  ],
+  authors: [{ name: "Jeremia" }],
+  openGraph: {
+    title: "Jeremia — Senior Frontend Developer & Next.js Specialist",
+    description:
+      "Portofolio Jeremia — Frontend Developer & Cloud Enthusiast dengan pengalaman 3+ tahun membangun web modern berbasis React, Next.js, dan performa tinggi.",
+    type: "website",
+    locale: "id_ID",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Jeremia — Senior Frontend Developer & Next.js Specialist",
+    description:
+      "Portofolio Jeremia — Frontend Developer & Cloud Enthusiast dengan pengalaman 3+ tahun membangun web modern berbasis React, Next.js, dan performa tinggi.",
+  },
 };
 
 export default function RootLayout({
@@ -30,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${barlow.variable} ${barlowCondensed.variable}`}>
+    <html lang="id" className={`${barlow.variable} ${barlowCondensed.variable}`}>
       <body>{children}</body>
     </html>
   );

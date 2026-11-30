@@ -33,7 +33,7 @@ export function Footer({ onNavClick }: FooterProps) {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© 2026 Jeremiya. All rights reserved.</span>
+          <span>© 2026 Jeremia. All rights reserved.</span>
           <span className="footer-made">
             Designed &amp; Built with <span className="accent">passion</span>
           </span>

@@ -53,22 +53,44 @@ export function WorkSection() {
                 </div>
               </div>
               <div className="project-links-col">
-                <a href={project.liveUrl} className="project-btn">
-                  <span>View Project</span>
-                  <svg
-                    width="14"
-                    height="14"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.5"
-                  >
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
-                </a>
-                <a href={project.githubUrl} className="project-btn-ghost">
-                  <span>GitHub</span>
-                </a>
+                {project.liveUrl && project.liveUrl !== "#" ? (
+                  <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="project-btn">
+                    <span>View Project</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.5"
+                    >
+                      <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                  </a>
+                ) : (
+                  <span className="project-btn" style={{ opacity: 0.35, cursor: "not-allowed", pointerEvents: "none" }}>
+                    <span>Coming Soon</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.5"
+                    >
+                      <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                  </span>
+                )}
+                {project.githubUrl && project.githubUrl !== "#" ? (
+                  <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="project-btn-ghost">
+                    <span>GitHub</span>
+                  </a>
+                ) : (
+                  <span className="project-btn-ghost" style={{ opacity: 0.35, cursor: "not-allowed", pointerEvents: "none" }}>
+                    <span>Private</span>
+                  </span>
+                )}
               </div>
             </article>
             {idx < PROJECTS.length - 1 && (

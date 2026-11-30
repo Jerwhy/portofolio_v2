@@ -108,13 +108,13 @@ export function AboutSection({ onNavClick }: AboutSectionProps) {
             <div className="about-body">
               <p className="about-lead">
                 Saya adalah seorang <strong>Frontend Developer</strong> dan{" "}
-                <strong>Cloud Enthusiast</strong> yang berdedikasi menciptakan
-                pengalaman digital yang memukau dan fungsional.
+                <strong>Cloud Enthusiast</strong> berbasis di Indonesia yang berdedikasi
+                menciptakan produk digital yang cepat, aksesibel, dan berdampak nyata.
               </p>
               <p>
-                Dengan fokus pada Frontend dan Cloud, saya membangun antarmuka
-                yang responsif dan performa tinggi, serta mendeploy aplikasi
-                yang skalabel di platform cloud modern.
+                Dengan keahlian mendalam pada ekosistem <strong>React & Next.js</strong> serta
+                infrastruktur cloud modern, saya fokus menghadirkan antarmuka responsif dengan
+                performa tinggi dan arsitektur yang terukur.
               </p>
             </div>
 
