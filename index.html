@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jeremia (JRY) — Frontend Developer & Cloud Enthusiast portfolio. Building responsive, high-performance web applications and scalable cloud architectures.">
+    <title>JEREMIA — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Preloader (Charles Leclerc Telemetry Style) -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-meta">// SYSTEM READY — TELEMETRY 2026</div>
+            <div class="preloader-name">
+                <span>J</span><span>E</span><span>R</span><span>E</span><span>M</span><span>I</span><span>A</span>
+            </div>
+            <div class="preloader-line">
+                <div class="preloader-fill" id="preloader-fill"></div>
+            </div>
+            <div class="preloader-bottom-row">
+                <span class="preloader-label">INITIALIZING</span>
+                <span class="preloader-count" id="preloader-count">0</span><span class="preloader-unit">%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <header class="header" id="header">
+        <div class="header-left">
+            <a href="#" class="logo">JERE<span class="logo-dot">.</span></a>
+        </div>
+        <div class="header-center">
+            <nav class="nav-desktop">
+                <a href="#showcase" class="nav-item">
+                    <span class="nav-roll">
+                        <span class="nav-roll-top">Overview</span>
+                        <span class="nav-roll-bottom">Overview</span>
+                    </span>
+                </a>
+                <a href="#about" class="nav-item">
+                    <span class="nav-roll">
+                        <span class="nav-roll-top">About</span>
+                        <span class="nav-roll-bottom">About</span>
+                    </span>
+                </a>
+                <a href="#work" class="nav-item">
+                    <span class="nav-roll">
+                        <span class="nav-roll-top">Work</span>
+                        <span class="nav-roll-bottom">Work</span>
+                    </span>
+                </a>
+                <a href="#skills" class="nav-item">
+                    <span class="nav-roll">
+                        <span class="nav-roll-top">Skills</span>
+                        <span class="nav-roll-bottom">Skills</span>
+                    </span>
+                </a>
+                <a href="#contact" class="nav-item">
+                    <span class="nav-roll">
+                        <span class="nav-roll-top">Contact</span>
+                        <span class="nav-roll-bottom">Contact</span>
+                    </span>
+                </a>
+            </nav>
+        </div>
+        <div class="header-right">
+            <span class="availability-dot"></span>
+            <span class="availability-text">Available</span>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                <span class="menu-btn-label">Menu</span>
+                <div class="menu-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+        </div>
+    </header>
+
+    <!-- FULLSCREEN NAV OVERLAY -->
+    <div class="nav-overlay" id="navOverlay">
+        <div class="nav-overlay-bg"></div>
+        <div class="nav-overlay-content">
+            <div class="nav-overlay-links">
+                <a href="#showcase" class="overlay-link" data-num="01">
+                    <span class="overlay-link-num">01</span>
+                    <span class="overlay-roll">
+                        <span class="overlay-roll-top">Overview</span>
+                        <span class="overlay-roll-bottom">Overview</span>
+                    </span>
+                </a>
+                <a href="#about" class="overlay-link" data-num="02">
+                    <span class="overlay-link-num">02</span>
+                    <span class="overlay-roll">
+                        <span class="overlay-roll-top">About</span>
+                        <span class="overlay-roll-bottom">About</span>
+                    </span>
+                </a>
+                <a href="#work" class="overlay-link" data-num="03">
+                    <span class="overlay-link-num">03</span>
+                    <span class="overlay-roll">
+                        <span class="overlay-roll-top">Work</span>
+                        <span class="overlay-roll-bottom">Work</span>
+                    </span>
+                </a>
+                <a href="#skills" class="overlay-link" data-num="04">
+                    <span class="overlay-link-num">04</span>
+                    <span class="overlay-roll">
+                        <span class="overlay-roll-top">Skills</span>
+                        <span class="overlay-roll-bottom">Skills</span>
+                    </span>
+                </a>
+                <a href="#experience" class="overlay-link" data-num="05">
+                    <span class="overlay-link-num">05</span>
+                    <span class="overlay-roll">
+                        <span class="overlay-roll-top">Experience</span>
+                        <span class="overlay-roll-bottom">Experience</span>
+                    </span>
+                </a>
+                <a href="#contact" class="overlay-link" data-num="06">
+                    <span class="overlay-link-num">06</span>
+                    <span class="overlay-roll">
+                        <span class="overlay-roll-top">Contact</span>
+                        <span class="overlay-roll-bottom">Contact</span>
+                    </span>
+                </a>
+            </div>
+            <div class="nav-overlay-footer">
+                <div class="overlay-socials">
+                    <a href="https://github.com/Jerwhy" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub" title="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram" title="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" class="social-btn" aria-label="Twitter / X" title="Twitter / X">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="overlay-email">
+                    <a href="mailto:hello@jeremiya.dev">hello@jeremiya.dev</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-noise"></div>
+
+        <!-- Top meta bar -->
+        <div class="hero-meta">
+            <div class="hero-meta-left">
+                <span class="hero-meta-label">Frontend Developer</span>
+                <span class="hero-meta-sep">—</span>
+                <span class="hero-meta-label">Cloud Enthusiast</span>
+            </div>
+            <div class="hero-meta-right">
+                <span class="hero-meta-label">Based in Indonesia</span>
+                <span class="hero-meta-sep">◆</span>
+                <span class="hero-meta-label live-time" id="liveTime">20:00</span>
+            </div>
+        </div>
+
+        <!-- Big name -->
+        <div class="hero-name-wrap">
+            <div class="hero-name-top">
+                <span class="hero-eyebrow">Portfolio 2026</span>
+            </div>
+            <h1 class="hero-name">
+                <span class="hero-name-line" data-reveal>JEREMIA</span>
+            </h1>
+            <div class="hero-name-sub">
+                <div class="hero-tagline">
+                    <span data-reveal-delay="0.3">Crafting</span>
+                    <span class="accent" data-reveal-delay="0.4">immersive</span>
+                    <span data-reveal-delay="0.5">digital experiences</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom strip -->
+        <div class="hero-bottom">
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-num" data-count="3">0</span>
+                    <span class="hero-stat-suf">+</span>
+                    <span class="hero-stat-label">Yrs Exp</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num" data-count="25">0</span>
+                    <span class="hero-stat-suf">+</span>
+                    <span class="hero-stat-label">Projects</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num" data-count="15">0</span>
+                    <span class="hero-stat-suf">+</span>
+                    <span class="hero-stat-label">Clients</span>
+                </div>
+            </div>
+            <a href="#work" class="hero-cta-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+                <span>Explore</span>
+            </a>
+            <div class="hero-scroll-hint">
+                <div class="hero-scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </div>
+
+        <!-- Accent circle decoration -->
+        <div class="hero-deco">
+            <div class="hero-deco-ring"></div>
+            <div class="hero-deco-dot"></div>
+        </div>
+    </section>
+
+    <!-- MARQUEE TICKER -->
+    <div class="ticker">
+        <div class="ticker-track">
+            <div class="ticker-inner" id="tickerInner">
+                <span>Web Development</span>
+                <span class="ticker-star">★</span>
+                <span>Frontend</span>
+                <span class="ticker-star">★</span>
+                <span>Creative Coding</span>
+                <span class="ticker-star">★</span>
+                <span>Frontend</span>
+                <span class="ticker-star">★</span>
+                <span>Cloud</span>
+                <span class="ticker-star">★</span>
+                <span>React &amp; Next.js</span>
+                <span class="ticker-star">★</span>
+                <span>Node.js</span>
+                <span class="ticker-star">★</span>
+                <span>Web Development</span>
+                <span class="ticker-star">★</span>
+                <span>Frontend</span>
+                <span class="ticker-star">★</span>
+                <span>Creative Coding</span>
+                <span class="ticker-star">★</span>
+                <span>Frontend</span>
+                <span class="ticker-star">★</span>
+                <span>Cloud</span>
+                <span class="ticker-star">★</span>
+                <span>React &amp; Next.js</span>
+                <span class="ticker-star">★</span>
+                <span>Node.js</span>
+                <span class="ticker-star">★</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHARLES LECLERC DIAGONAL DECK SHOWCASE (from bottom-right to center to top-left) -->
+    <section class="cl-deck-section" id="showcase">
+        <div class="cl-deck-sticky">
+            <div class="cl-deck-bg-grid"></div>
+            
+            <div class="cl-deck-header">
+                <div class="cl-deck-tag">
+                    <span class="cl-deck-tag-dot"></span>
+                    <span>OVERVIEW // CHAPTER 01</span>
+                </div>
+                <p class="cl-deck-quote">
+                    Legendary digital architectures, scalable engineering, and fluid motion design.
+                    Crafting experiences that turn complex code into seamless, high-speed interfaces.
+                </p>
+                <div class="cl-deck-direction-hint">
+                    <span class="hint-arrow">↘</span>
+                    <span>SCROLL TO GLIDE CARDS</span>
+                </div>
+            </div>
+
+            <!-- The Motion Deck Track where cards move from Bottom-Right to Center to Top-Left -->
+            <div class="cl-deck-stage" id="deckStage">
+                
+                <!-- Card 1: GENERAL INFOS -->
+                <div class="cl-card" data-card="0">
+                    <div class="cl-card-tab">
+                        <span class="tab-dot"></span>
+                        <span>GENERAL INFOS</span>
+                    </div>
+                    <div class="cl-card-driver-box">
+                        <div class="driver-badge-top">
+                            <span class="driver-num">01</span>
+                            <span class="driver-code">SPEC // TELEMETRY</span>
+                        </div>
+                        <div class="driver-monogram">JRY</div>
+                        <div class="driver-tagline">FRONTEND &amp; CLOUD ENTHUSIAST</div>
+                    </div>
+                    <div class="cl-card-rows">
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">DATE OF BIRTH / EXP</span>
+                            <span class="cl-card-row-val">3+ YEARS CODING</span>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">HOMETOWN</span>
+                            <span class="cl-card-row-val">INDONESIA 🇮🇩</span>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">DISCIPLINE</span>
+                            <span class="cl-card-row-val">WEB DEV &amp; ARCHITECTURE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: STATS -->
+                <div class="cl-card" data-card="1">
+                    <div class="cl-card-tab">
+                        <span class="tab-dot"></span>
+                        <span>STATS</span>
+                    </div>
+                    <div class="cl-card-rows cl-stats-block">
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">GRAND PRIX RACED / PROJECTS</span>
+                            <span class="cl-card-row-val cl-stat-num">25<span class="accent-red">+</span></span>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">PODIUMS / HAPPY CLIENTS</span>
+                            <span class="cl-card-row-val cl-stat-num">15<span class="accent-red">+</span></span>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">VICTORIES / YEARS ACTIVE</span>
+                            <span class="cl-card-row-val cl-stat-num">03<span class="accent-red">+</span></span>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">POLE POSITIONS / COMMITS</span>
+                            <span class="cl-card-row-val cl-stat-num">1,420<span class="accent-red">+</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: RACING INFOS -->
+                <div class="cl-card" data-card="2">
+                    <div class="cl-card-tab">
+                        <span class="tab-dot"></span>
+                        <span>RACING INFOS</span>
+                    </div>
+                    <div class="cl-card-rows">
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">RACING TEAM &amp; SPONSORS</span>
+                            <div class="racing-team-logos">
+                                <span class="logo-text-ferrari">FERRARI RED</span>
+                                <span class="sep-slash">/</span>
+                                <span class="logo-text-hp">HP</span>
+                            </div>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">HELMETS &amp; TECH GEAR</span>
+                            <div class="gear-box">
+                                <div class="gear-thumb">
+                                    <div class="gear-thumb-glow"></div>
+                                    <span class="gear-spec-label">ABU DHABI 2024 SPEC</span>
+                                </div>
+                                <div class="gear-controls">
+                                    <span class="gear-name">Abu Dhabi 2024</span>
+                                    <div class="gear-arrows">
+                                        <button type="button" class="gear-arrow-btn" aria-label="Previous gear">←</button>
+                                        <button type="button" class="gear-arrow-btn" aria-label="Next gear">→</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">NUMBER</span>
+                            <span class="cl-card-row-val car-number">16</span>
+                        </div>
+                        <div class="cl-card-row">
+                            <span class="cl-card-row-label">AVAILABILITY</span>
+                            <span class="cl-card-row-val val-status">⚡ OPEN TO COLLABORATE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: SELECTED CHAPTERS -->
+                <div class="cl-card" data-card="3">
+                    <div class="cl-card-tab">
+                        <span class="tab-dot"></span>
+                        <span>CHAPTERS</span>
+                    </div>
+                    <div class="cl-card-chapters">
+                        <div class="chapter-item">
+                            <span class="chapter-num">01</span>
+                            <div class="chapter-info">
+                                <span class="chapter-name">E-COMMERCE ENGINE</span>
+                                <span class="chapter-desc">High-concurrency React &amp; Stripe</span>
+                            </div>
+                        </div>
+                        <div class="chapter-item">
+                            <span class="chapter-num">02</span>
+                            <div class="chapter-info">
+                                <span class="chapter-name">ANALYTICS TELEMETRY</span>
+                                <span class="chapter-desc">Next.js &amp; Real-time Streaming</span>
+                            </div>
+                        </div>
+                        <div class="chapter-item">
+                            <span class="chapter-num">03</span>
+                            <div class="chapter-info">
+                                <span class="chapter-name">AI CREATIVE GENERATOR</span>
+                                <span class="chapter-desc">Python ML &amp; API Pipeline</span>
+                            </div>
+                        </div>
+                        <a href="#work" class="chapter-view-all">Explore All Projects →</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Progress tracking bar -->
+            <div class="cl-deck-progress-track">
+                <div class="cl-deck-progress-bar" id="deckProgress"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="scroll-bg-text" data-dir="-1">
+            <div class="scroll-bg-track">
+                <span>ABOUT ME • <span class="accent-word">FRONTEND</span> DEV • CLOUD ENTHUSIAST • JAVASCRIPT • INDONESIA • </span>
+                <span>ABOUT ME • <span class="accent-word">FRONTEND</span> DEV • CLOUD ENTHUSIAST • JAVASCRIPT • INDONESIA • </span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="section-label">
+                <span class="section-num">02</span>
+                <span>About</span>
+            </div>
+
+            <div class="about-editorial-grid">
+                <!-- Left: Interactive Dual-Photo Notched Frame (Hover / Touch to Reveal 2nd Photo) -->
+                <div class="about-showcase-card" id="aboutPortrait" tabindex="0" role="button" aria-label="Sentuh atau arahkan kursor untuk melihat foto kedua">
+                    <!-- SVG ClipPaths (normalized 0..1): notched outer frame + concave curved wave reveal -->
+                    <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+                        <defs>
+                            <clipPath id="aboutNotchClip" clipPathUnits="objectBoundingBox">
+                                <path d="M 0.04,0.005 L 0.96,0.005 Q 0.995,0.005 0.995,0.04 L 0.995,0.83 Q 0.995,0.87 0.955,0.87 L 0.655,0.87 Q 0.61,0.87 0.585,0.91 L 0.55,0.96 Q 0.525,0.995 0.48,0.995 L 0.04,0.995 Q 0.005,0.995 0.005,0.96 L 0.005,0.04 Q 0.005,0.005 0.04,0.005 Z" />
+                            </clipPath>
+                            <clipPath id="aboutWaveClip" clipPathUnits="objectBoundingBox">
+                                <path d="M 0,0 Q 0.5,0.12 1,0 L 1,1 L 0,1 Z" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+
+                    <!-- Clipped Dual-Photo Stage (Foto 2 stationary underneath, Foto 1 black curved-wave layer on top) -->
+                    <div class="about-notch-media">
+                        <img src="img/about-photo-2.png" alt="Frontend &amp; Cloud Workspace" class="about-photo-secondary" loading="lazy" decoding="async">
+                        <div class="about-wave-curtain">
+                            <img src="img/about-photo-1.png" alt="Frontend &amp; Cloud 3D Core" class="about-photo-primary" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                    <!-- Notched Border Overlay (grey at rest, neon #D2FF00 on hover/touch) -->
+                    <svg class="about-notch-border" viewBox="0 0 400 400" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                        <path class="about-notch-path" d="M 16,2 L 384,2 Q 398,2 398,16 L 398,332 Q 398,348 382,348 L 262,348 Q 244,348 234,364 L 220,384 Q 210,398 192,398 L 16,398 Q 2,398 2,384 L 2,16 Q 2,2 16,2 Z"
+                              stroke-width="2.2" vector-effect="non-scaling-stroke" />
+                    </svg>
+
+                    <!-- Bottom-Right Notch Label -->
+                    <div class="about-notch-label">
+                        <span class="notch-label-title">Frontend</span>
+                        <span class="notch-label-year">2026</span>
+                    </div>
+                </div>
+
+                <!-- Right: Editorial Content + Narrative + Specs Table -->
+                <div class="about-editorial-main">
+                    <h2 class="about-headline">
+                        <span class="cl-line"><span>Building digital</span></span>
+                        <span class="cl-line"><span>things that</span></span>
+                        <span class="cl-line"><span class="italic-accent">matter.</span></span>
+                    </h2>
+                    <div class="about-body">
+                        <p class="about-lead">Saya adalah seorang <strong>Frontend Developer</strong> dan <strong>Cloud Enthusiast</strong> yang berdedikasi menciptakan pengalaman digital yang memukau dan fungsional.</p>
+                        <p>Dengan fokus pada Frontend dan Cloud, saya membangun antarmuka yang responsif dan performa tinggi, serta mendeploy aplikasi yang skalabel di platform cloud modern.</p>
+                    </div>
+
+                    <!-- Specs Matrix Table directly integrated with background -->
+                    <div class="about-editorial-specs">
+                        <div class="specs-grid">
+                            <div class="spec-box cl-line-draw">
+                                <span class="spec-label">NAME</span>
+                                <span class="spec-val">Jeremia</span>
+                            </div>
+                            <div class="spec-box cl-line-draw">
+                                <span class="spec-label">LOCATION</span>
+                                <span class="spec-val">Indonesia ID</span>
+                            </div>
+                            <div class="spec-box cl-line-draw">
+                                <span class="spec-label">EXPERIENCE</span>
+                                <span class="spec-val accent">3+ Years</span>
+                            </div>
+                            <div class="spec-box cl-line-draw">
+                                <span class="spec-label">PRIMARY STACK</span>
+                                <span class="spec-val">Next.js / React</span>
+                            </div>
+                            <div class="spec-box cl-line-draw">
+                                <span class="spec-label">STATUS</span>
+                                <span class="spec-val status-live">● Open to Work</span>
+                            </div>
+                            <div class="spec-box cl-line-draw">
+                                <span class="spec-label">PROJECTS</span>
+                                <span class="spec-val accent">25+ Done</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-actions">
+                        <a href="#contact" class="cta-link">
+                            <span>Start a Project</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#work" class="about-ghost-link">
+                            <span>View Selected Work</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section section-dark" id="work">
+        <div class="scroll-bg-text" data-dir="1">
+            <div class="scroll-bg-track">
+                <span>SELECTED WORKS • <span class="accent-word">PROJECTS</span> • PERFORMANCE • HIGH OCTANE • SPEED • </span>
+                <span>SELECTED WORKS • <span class="accent-word">PROJECTS</span> • PERFORMANCE • HIGH OCTANE • SPEED • </span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="section-header-row">
+                <div class="section-label">
+                    <span class="section-num">03</span>
+                    <span>Selected Work</span>
+                </div>
+                <div class="section-title-big">
+                    <span class="cl-line"><span>Projects<span class="accent">.</span></span></span>
+                </div>
+            </div>
+
+            <!-- Project 01 -->
+            <article class="project-row">
+                <div class="project-num">01</div>
+                <div class="project-info">
+                    <div class="project-tags-row">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <h3 class="project-name">E-Commerce Platform</h3>
+                    <p class="project-desc">Full-stack e-commerce platform with real-time inventory management, Stripe payment integration, and comprehensive admin dashboard.</p>
+                </div>
+                <div class="project-visual cl-mask">
+                    <div class="project-visual-inner pv-1">
+                        <div class="pv-pattern"></div>
+                        <span>E-Commerce</span>
+                    </div>
+                </div>
+                <div class="project-links-col">
+                    <a href="#" class="project-btn"><span>View Project</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="#" class="project-btn-ghost"><span>GitHub</span></a>
+                </div>
+            </article>
+
+            <div class="project-divider cl-line-draw"></div>
+
+            <!-- Project 02 -->
+            <article class="project-row">
+                <div class="project-num">02</div>
+                <div class="project-info">
+                    <div class="project-tags-row">
+                        <span>Next.js</span>
+                        <span>Tailwind</span>
+                        <span>Framer</span>
+                    </div>
+                    <h3 class="project-name">Analytics Dashboard</h3>
+                    <p class="project-desc">Interactive analytics dashboard with animated data visualizations, dark mode, and real-time streaming metrics.</p>
+                </div>
+                <div class="project-visual cl-mask">
+                    <div class="project-visual-inner pv-2">
+                        <div class="pv-pattern"></div>
+                        <span>Dashboard</span>
+                    </div>
+                </div>
+                <div class="project-links-col">
+                    <a href="#" class="project-btn"><span>View Project</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="#" class="project-btn-ghost"><span>GitHub</span></a>
+                </div>
+            </article>
+
+            <div class="project-divider cl-line-draw"></div>
+
+            <!-- Project 03 -->
+            <article class="project-row">
+                <div class="project-num">03</div>
+                <div class="project-info">
+                    <div class="project-tags-row">
+                        <span>React</span>
+                        <span>Firebase</span>
+                        <span>WebRTC</span>
+                    </div>
+                    <h3 class="project-name">Real-Time Chat App</h3>
+                    <p class="project-desc">Modern messaging application with video calls, file sharing, end-to-end encryption, and seamless group chats.</p>
+                </div>
+                <div class="project-visual cl-mask">
+                    <div class="project-visual-inner pv-3">
+                        <div class="pv-pattern"></div>
+                        <span>Chat App</span>
+                    </div>
+                </div>
+                <div class="project-links-col">
+                    <a href="#" class="project-btn"><span>View Project</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="#" class="project-btn-ghost"><span>GitHub</span></a>
+                </div>
+            </article>
+
+            <div class="project-divider cl-line-draw"></div>
+
+            <!-- Project 04 -->
+            <article class="project-row">
+                <div class="project-num">04</div>
+                <div class="project-info">
+                    <div class="project-tags-row">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>REST API</span>
+                    </div>
+                    <h3 class="project-name">AI Image Generator</h3>
+                    <p class="project-desc">Machine learning powered image generation tool with custom model training and scalable API endpoint architecture.</p>
+                </div>
+                <div class="project-visual cl-mask">
+                    <div class="project-visual-inner pv-4">
+                        <div class="pv-pattern"></div>
+                        <span>AI Tool</span>
+                    </div>
+                </div>
+                <div class="project-links-col">
+                    <a href="#" class="project-btn"><span>View Project</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <a href="#" class="project-btn-ghost"><span>GitHub</span></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+        <div class="scroll-bg-text" data-dir="-1">
+            <div class="scroll-bg-track">
+                <span>TECH STACK • <span class="accent-word">EXPERTISE</span> • CAPABILITIES • FRONTEND • BACKEND • ARCHITECTURE • </span>
+                <span>TECH STACK • <span class="accent-word">EXPERTISE</span> • CAPABILITIES • FRONTEND • BACKEND • ARCHITECTURE • </span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="section-header-row">
+                <div class="section-label">
+                    <span class="section-num">04</span>
+                    <span>Expertise</span>
+                </div>
+                <div class="section-title-big">
+                    <span class="cl-line"><span>Skills<span class="accent">.</span></span></span>
+                </div>
+            </div>
+
+            <div class="skills-layout">
+                <div class="skill-block">
+                    <div class="skill-block-head">
+                        <span class="skill-block-icon">◎</span>
+                        <h3>Frontend</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>HTML5 / CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>TypeScript</li>
+                        <li>React.js</li>
+                        <li>Next.js</li>
+                        <li>Tailwind CSS</li>
+                        <li>Framer Motion</li>
+                        <li>Three.js / WebGL</li>
+                    </ul>
+                </div>
+                <div class="skill-block">
+                    <div class="skill-block-head">
+                        <span class="skill-block-icon">◎</span>
+                        <h3>Cloud &amp; DevOps</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>AWS (EC2, S3, Lambda)</li>
+                        <li>Google Cloud Platform</li>
+                        <li>Docker &amp; Kubernetes</li>
+                        <li>CI/CD Pipelines</li>
+                        <li>Vercel / Netlify</li>
+                        <li>Firebase Hosting</li>
+                        <li>REST APIs</li>
+                        <li>Cloud Databases</li>
+                    </ul>
+                </div>
+                <div class="skill-block">
+                    <div class="skill-block-head">
+                        <span class="skill-block-icon">◎</span>
+                        <h3>Tools &amp; Workflow</h3>
+                    </div>
+                    <ul class="skill-list">
+                        <li>Git &amp; GitHub</li>
+                        <li>VS Code</li>
+                        <li>Figma</li>
+                        <li>Postman</li>
+                        <li>Linux / Terminal</li>
+                        <li>Agile / Scrum</li>
+                        <li>Performance Optimization</li>
+                        <li>Web Accessibility</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-dark" id="experience">
+        <div class="scroll-bg-text" data-dir="1">
+            <div class="scroll-bg-track">
+                <span>CAREER JOURNEY • <span class="accent-word">MILESTONES</span> • EXPERIENCE • TIMELINE • EVOLUTION • </span>
+                <span>CAREER JOURNEY • <span class="accent-word">MILESTONES</span> • EXPERIENCE • TIMELINE • EVOLUTION • </span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="section-header-row">
+                <div class="section-label">
+                    <span class="section-num">05</span>
+                    <span>Career</span>
+                </div>
+                <div class="section-title-big">
+                    <span class="cl-line"><span>Experience<span class="accent">.</span></span></span>
+                </div>
+            </div>
+
+            <div class="exp-list">
+                <div class="exp-item">
+                    <div class="exp-year">2024<br>— Now</div>
+                    <div class="exp-line-wrap">
+                        <div class="exp-dot current"></div>
+                        <div class="exp-vline"></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-top-row">
+                            <h3 class="exp-role">Senior Frontend Developer</h3>
+                            <span class="exp-badge">Current</span>
+                        </div>
+                        <p class="exp-company">Tech Company</p>
+                        <p class="exp-desc">Leading frontend development team, implementing modern web applications using React, Next.js, and TypeScript. Improved site performance by 40% and mentored junior developers.</p>
+                        <div class="exp-tags">
+                            <span>React</span><span>Next.js</span><span>TypeScript</span><span>Team Lead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-year">2022<br>— 2024</div>
+                    <div class="exp-line-wrap">
+                        <div class="exp-dot"></div>
+                        <div class="exp-vline"></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-top-row">
+                            <h3 class="exp-role">Frontend Developer</h3>
+                        </div>
+                        <p class="exp-company">Digital Agency</p>
+                        <p class="exp-desc">Developed and maintained multiple client projects. Built RESTful APIs, implemented authentication systems, and designed responsive user interfaces.</p>
+                        <div class="exp-tags">
+                            <span>Node.js</span><span>React</span><span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-year">2021<br>— 2022</div>
+                    <div class="exp-line-wrap">
+                        <div class="exp-dot"></div>
+                    </div>
+                    <div class="exp-body">
+                        <div class="exp-top-row">
+                            <h3 class="exp-role">Junior Web Developer</h3>
+                        </div>
+                        <p class="exp-company">Startup Inc.</p>
+                        <p class="exp-desc">Started my professional journey building web interfaces, learning modern frameworks, and collaborating with design teams on product development.</p>
+                        <div class="exp-tags">
+                            <span>HTML/CSS</span><span>JavaScript</span><span>PHP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="scroll-bg-text" data-dir="-1">
+            <div class="scroll-bg-track">
+                <span>LET'S WORK TOGETHER • <span class="accent-word">COLLABORATE</span> • START A PROJECT • GET IN TOUCH • </span>
+                <span>LET'S WORK TOGETHER • <span class="accent-word">COLLABORATE</span> • START A PROJECT • GET IN TOUCH • </span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="contact-wrap">
+                <div class="contact-left">
+                    <div class="section-label">
+                        <span class="section-num">06</span>
+                        <span>Contact</span>
+                    </div>
+                    <h2 class="contact-heading">
+                        <span class="cl-line"><span>Got a project</span></span>
+                        <span class="cl-line"><span>in mind<span class="accent">?</span></span></span>
+                    </h2>
+                    <p class="contact-sub">Saya selalu terbuka untuk mendiskusikan proyek baru, ide kreatif, atau kesempatan kolaborasi.</p>
+
+                    <div class="contact-info-list">
+                        <a href="mailto:hello@jeremiya.dev" class="contact-info-item">
+                            <span class="contact-info-label">Email</span>
+                            <span class="contact-info-val">hello@jeremiya.dev <span class="accent">↗</span></span>
+                        </a>
+                        <div class="contact-info-item">
+                            <span class="contact-info-label">Location</span>
+                            <span class="contact-info-val">Indonesia, Asia</span>
+                        </div>
+                        <div class="contact-info-item">
+                            <span class="contact-info-label">Response</span>
+                            <span class="contact-info-val">Within 24 hours</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/Jerwhy" target="_blank" rel="noopener" class="social-pill" aria-label="GitHub" title="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-pill" aria-label="LinkedIn" title="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" class="social-pill" aria-label="Instagram" title="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-pill" aria-label="Twitter / X" title="Twitter / X">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-field">
+                            <label>Name</label>
+                            <input type="text" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-field">
+                            <label>Email</label>
+                            <input type="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-field">
+                            <label>Project Budget</label>
+                            <select name="budget">
+                                <option value="">Select range...</option>
+                                <option>Under $1,000</option>
+                                <option>$1,000 — $5,000</option>
+                                <option>$5,000 — $15,000</option>
+                                <option>$15,000+</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label>Message</label>
+                            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#" class="footer-logo">JRY<span class="accent">.</span></a>
+                <div class="footer-nav">
+                    <a href="#showcase" class="nav-item">
+                        <span class="nav-roll">
+                            <span class="nav-roll-top">Overview</span>
+                            <span class="nav-roll-bottom">Overview</span>
+                        </span>
+                    </a>
+                    <a href="#about" class="nav-item">
+                        <span class="nav-roll">
+                            <span class="nav-roll-top">About</span>
+                            <span class="nav-roll-bottom">About</span>
+                        </span>
+                    </a>
+                    <a href="#work" class="nav-item">
+                        <span class="nav-roll">
+                            <span class="nav-roll-top">Work</span>
+                            <span class="nav-roll-bottom">Work</span>
+                        </span>
+                    </a>
+                    <a href="#skills" class="nav-item">
+                        <span class="nav-roll">
+                            <span class="nav-roll-top">Skills</span>
+                            <span class="nav-roll-bottom">Skills</span>
+                        </span>
+                    </a>
+                    <a href="#contact" class="nav-item">
+                        <span class="nav-roll">
+                            <span class="nav-roll-top">Contact</span>
+                            <span class="nav-roll-bottom">Contact</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Jeremiya. All rights reserved.</span>
+                <span class="footer-made">Designed & Built with <span class="accent">passion</span></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
