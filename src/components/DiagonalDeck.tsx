@@ -8,20 +8,15 @@ export function DiagonalDeck({ onExploreClick }: DiagonalDeckProps) {
   return (
     <section className="cl-deck-section" id="showcase">
       <div className="cl-deck-sticky">
-        <div className="cl-deck-bg-grid" />
-
         <div className="cl-deck-header">
           <div className="cl-deck-tag">
-            <span className="cl-deck-tag-dot" />
-            <span>OVERVIEW // CHAPTER 01</span>
+            <span>OVERVIEW // 01</span>
           </div>
           <p className="cl-deck-quote">
-            Legendary digital architectures, scalable engineering, and fluid
-            motion design. Crafting experiences that turn complex code into
-            seamless, high-speed interfaces.
+            Building fast, maintainable web interfaces with Next.js, TypeScript,
+            and cloud infrastructure.
           </p>
           <div className="cl-deck-direction-hint">
-            <span className="hint-arrow">↘</span>
             <span>SCROLL TO GLIDE CARDS</span>
           </div>
         </div>
@@ -30,25 +25,24 @@ export function DiagonalDeck({ onExploreClick }: DiagonalDeckProps) {
           {/* Card 1: GENERAL INFOS */}
           <div className="cl-card" data-card="0">
             <div className="cl-card-tab">
-              <span className="tab-dot" />
               <span>GENERAL INFOS</span>
             </div>
             <div className="cl-card-driver-box">
               <div className="driver-badge-top">
                 <span className="driver-num">01</span>
-                <span className="driver-code">SPEC // TELEMETRY</span>
+                <span className="driver-code">PROFILE</span>
               </div>
               <div className="driver-monogram">JRY</div>
-              <div className="driver-tagline">FRONTEND &amp; CLOUD ENTHUSIAST</div>
+              <div className="driver-tagline">FRONTEND &amp; CLOUD ENGINEER</div>
             </div>
             <div className="cl-card-rows">
               <div className="cl-card-row">
-                <span className="cl-card-row-label">DATE OF BIRTH / EXP</span>
+                <span className="cl-card-row-label">EXPERIENCE</span>
                 <span className="cl-card-row-val">3+ YEARS CODING</span>
               </div>
               <div className="cl-card-row">
-                <span className="cl-card-row-label">HOMETOWN</span>
-                <span className="cl-card-row-val">INDONESIA 🇮🇩</span>
+                <span className="cl-card-row-label">LOCATION</span>
+                <span className="cl-card-row-val">INDONESIA</span>
               </div>
               <div className="cl-card-row">
                 <span className="cl-card-row-label">DISCIPLINE</span>
@@ -60,13 +54,12 @@ export function DiagonalDeck({ onExploreClick }: DiagonalDeckProps) {
           {/* Card 2: STATS */}
           <div className="cl-card" data-card="1">
             <div className="cl-card-tab">
-              <span className="tab-dot" />
-              <span>STATS</span>
+              <span>FOCUS AREAS</span>
             </div>
             <div className="cl-card-rows cl-stats-block">
               <div className="cl-card-row">
                 <span className="cl-card-row-label">
-                  GRAND PRIX RACED / PROJECTS
+                  SHIPPED PROJECTS
                 </span>
                 <span className="cl-card-row-val cl-stat-num">
                   25<span className="accent-red">+</span>
@@ -74,7 +67,7 @@ export function DiagonalDeck({ onExploreClick }: DiagonalDeckProps) {
               </div>
               <div className="cl-card-row">
                 <span className="cl-card-row-label">
-                  PODIUMS / HAPPY CLIENTS
+                  CLIENT COLLABORATIONS
                 </span>
                 <span className="cl-card-row-val cl-stat-num">
                   15<span className="accent-red">+</span>
@@ -82,7 +75,7 @@ export function DiagonalDeck({ onExploreClick }: DiagonalDeckProps) {
               </div>
               <div className="cl-card-row">
                 <span className="cl-card-row-label">
-                  VICTORIES / YEARS ACTIVE
+                  YEARS ACTIVE
                 </span>
                 <span className="cl-card-row-val cl-stat-num">
                   03<span className="accent-red">+</span>
@@ -90,78 +83,59 @@ export function DiagonalDeck({ onExploreClick }: DiagonalDeckProps) {
               </div>
               <div className="cl-card-row">
                 <span className="cl-card-row-label">
-                  POLE POSITIONS / COMMITS
+                  PRIMARY STACK
                 </span>
-                <span className="cl-card-row-val cl-stat-num">
-                  1,420<span className="accent-red">+</span>
+                <span className="cl-card-row-val">
+                  NEXT.JS / TS
                 </span>
               </div>
             </div>
           </div>
 
-          {/* Card 3: RACING INFOS */}
+          {/* Card 3: TECH STACK */}
           <div className="cl-card" data-card="2">
             <div className="cl-card-tab">
-              <span className="tab-dot" />
-              <span>RACING INFOS</span>
+              <span>TECH STACK</span>
             </div>
             <div className="cl-card-rows">
               <div className="cl-card-row">
                 <span className="cl-card-row-label">
-                  RACING TEAM &amp; SPONSORS
+                  CORE STACK
                 </span>
                 <div className="racing-team-logos">
-                  <span className="logo-text-ferrari">FERRARI RED</span>
+                  <span className="logo-text-ferrari">NEXT.JS</span>
                   <span className="sep-slash">/</span>
-                  <span className="logo-text-hp">HP</span>
+                  <span className="logo-text-hp">TYPESCRIPT</span>
                 </div>
               </div>
               <div className="cl-card-row">
-                <span className="cl-card-row-label">HELMETS &amp; TECH GEAR</span>
+                <span className="cl-card-row-label">ENVIRONMENT</span>
                 <div className="gear-box">
                   <div className="gear-thumb">
-                    <div className="gear-thumb-glow" />
-                    <span className="gear-spec-label">ABU DHABI 2024 SPEC</span>
+                    <span className="gear-spec-label">CLOUD &amp; DEVOPS</span>
                   </div>
                   <div className="gear-controls">
-                    <span className="gear-name">Abu Dhabi 2024</span>
-                    <div className="gear-arrows">
-                      <button
-                        type="button"
-                        className="gear-arrow-btn"
-                        aria-label="Previous gear"
-                      >
-                        ←
-                      </button>
-                      <button
-                        type="button"
-                        className="gear-arrow-btn"
-                        aria-label="Next gear"
-                      >
-                        →
-                      </button>
-                    </div>
+                    <span className="gear-name">Vercel / Docker / Linux</span>
                   </div>
                 </div>
               </div>
               <div className="cl-card-row">
-                <span className="cl-card-row-label">NUMBER</span>
-                <span className="cl-card-row-val car-number">16</span>
+                <span className="cl-card-row-label">TIMEZONE</span>
+                <span className="cl-card-row-val car-number">UTC+7</span>
               </div>
               <div className="cl-card-row">
                 <span className="cl-card-row-label">AVAILABILITY</span>
                 <span className="cl-card-row-val val-status">
-                  ⚡ OPEN TO COLLABORATE
+                  OPEN TO COLLABORATE
                 </span>
               </div>
             </div>
           </div>
 
-          {/* Card 4: CHAPTERS */}
+          {/* Card 4: SELECTED WORK */}
           <div className="cl-card" data-card="3">
             <div className="cl-card-tab">
-              <span className="tab-dot" />
-              <span>CHAPTERS</span>
+              <span>SELECTED WORK</span>
             </div>
             <div className="cl-card-chapters">
               <div className="chapter-item">

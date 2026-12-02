@@ -66,7 +66,7 @@ export const PROJECTS: Project[] = [
     visualClass: "pv-1",
     visualLabel: "E-Commerce",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Jerwhy",
   },
   {
     num: "02",
@@ -76,7 +76,7 @@ export const PROJECTS: Project[] = [
     visualClass: "pv-2",
     visualLabel: "Dashboard",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Jerwhy",
   },
   {
     num: "03",
@@ -86,7 +86,7 @@ export const PROJECTS: Project[] = [
     visualClass: "pv-3",
     visualLabel: "Chat App",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Jerwhy",
   },
   {
     num: "04",
@@ -96,7 +96,7 @@ export const PROJECTS: Project[] = [
     visualClass: "pv-4",
     visualLabel: "AI Tool",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Jerwhy",
   },
 ];
 
